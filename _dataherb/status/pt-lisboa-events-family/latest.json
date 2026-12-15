@@ -1,0 +1,62 @@
+{
+  "spec": "dataherb.status/v1",
+  "job": {
+    "id": "pt-lisboa-events-family",
+    "name": "Lisbon family events",
+    "orchestrator": "manual",
+    "expected_interval": "P1D",
+    "owner": "Wayfacts (spikinglabs)",
+    "tags": [
+      "wayfacts",
+      "country-pt",
+      "place-lisboa",
+      "domain-events",
+      "family",
+      "children"
+    ]
+  },
+  "run": {
+    "id": "2026-12-15T15:06:55Z",
+    "status": "success",
+    "started_at": "2026-12-15T15:06:55Z",
+    "finished_at": "2026-12-15T15:07:09Z",
+    "duration_seconds": 14.078,
+    "trigger": "manual"
+  },
+  "last_success": {
+    "id": "2026-12-15T15:06:55Z",
+    "status": "success",
+    "started_at": "2026-12-15T15:06:55Z",
+    "finished_at": "2026-12-15T15:07:09Z",
+    "duration_seconds": 14.078,
+    "trigger": "manual"
+  },
+  "datasets": [
+    {
+      "id": "pt-lisboa-events-family",
+      "rows": 38
+    }
+  ],
+  "checks": [
+    {
+      "name": "agendalx",
+      "status": "pass",
+      "value": 38
+    }
+  ],
+  "metrics": {
+    "sources": 1,
+    "sources_failing": 0,
+    "sources_degraded": 0,
+    "records": 38,
+    "rejections": 0,
+    "pages": 7,
+    "model_calls": 0,
+    "cost_eur": 0.0
+  },
+  "producer": {
+    "name": "gleanyard",
+    "version": "0.14.0"
+  },
+  "written_at": "2026-12-15T15:07:09Z"
+}

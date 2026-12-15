@@ -1,0 +1,60 @@
+# One public event in Lisbon that the organiser marks for children or families.
+name: family-event
+version: 1
+description: One public event in Lisbon marked for children or families by Agenda Cultural de Lisboa.
+identity: [source_ref]
+fields:
+  title:
+    type: string
+    required: true
+    max_length: 300
+    description: Title in Portuguese, as published.
+  subtitle:
+    type: string
+    max_length: 300
+  start_date:
+    type: date
+    required: true
+    description: First date still to come (the source rolls this forward).
+    scope: {min: today-1}
+  end_date:
+    type: date
+    description: Last date of the event.
+  dates_text:
+    type: string
+    description: Dates as the source writes them, in Portuguese.
+  times_text:
+    type: time_text
+    description: Times as the source writes them.
+  venue:
+    type: string
+    many: true
+    description: Venue names.
+  categories:
+    type: string
+    many: true
+    description: Agenda categories (teatro, música, ciências...).
+  tags:
+    type: string
+    many: true
+    description: Agenda tags (gratuito, natal, ar livre...).
+  audience:
+    type: string
+    required: true
+    description: Who the event is for, from the source's audience field or tags.
+    scope: {enum: [children, families]}
+  price_category:
+    type: string
+    description: free, value (paid, see the source page) or unknown.
+    scope: {enum: [free, value, unknown]}
+  description:
+    type: text
+    class: protected_text
+    description: Short description in Portuguese, as published.
+  source_ref:
+    type: string
+    required: true
+    description: Event id in Agenda Cultural de Lisboa.
+  source_url:
+    type: url
+    required: true

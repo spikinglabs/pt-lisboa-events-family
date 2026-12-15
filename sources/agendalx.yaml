@@ -1,0 +1,57 @@
+# Agenda Cultural de Lisboa: the city's official culture agenda. The city publishes its event
+# data as open data under CC BY 4.0 (dados.cm-lisboa.pt / dados.gov.pt, "Agenda Cultural de
+# Lisboa") and names this WordPress JSON API as its source. Only events marked for children
+# (crianças) or families (famílias) are kept.
+id: agendalx
+schema: family-event
+enabled: true
+delivery: json
+url: https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100
+pagination: {param: page, start: 1, step: 1, max_pages: 15}
+extract:
+  mode: fields
+  map:
+    title: title.rendered
+    subtitle: subtitle
+    start_date: StartDate
+    end_date: LastDate
+    dates_text: string_dates
+    times_text: string_times
+    venue: venue.*.name
+    categories: categories_name_list.*.name
+    tags: tags_name_list.*.name
+    price_category: price_cat
+    description: description.0
+    source_ref: id
+    source_url: link
+  cases:
+    - when: {target_audience.criancas.slug: criancas}
+      set: {audience: children}
+    - when: {tags_name_list.criancas.slug: criancas}
+      set: {audience: children}
+    - when: {target_audience.familias.slug: familias}
+      set: {audience: families}
+    - when: {tags_name_list.familias.slug: familias}
+      set: {audience: families}
+fetch:
+  max_requests: 20
+  delay_seconds: 2
+coverage: {country: PT, city: Lisboa, scope_type: municipality, scope_name: Lisboa, categories: [events, family]}
+evidence: agendalx
+rights:
+  review_status: approved
+  collection_basis: open_licence
+  copyright_class: open_licence
+  database_rights: licensed
+  effective_tier: open_attribution
+  license_id: CC-BY-4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  attribution_required: true
+  attribution_text: "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0"
+  allowed_actions:
+    private_store: true
+    normalize: true
+    redistribute_facts: true
+    redistribute_text: true
+  public_fields: [title, subtitle, start_date, end_date, dates_text, times_text, venue, categories, tags, audience, price_category, description, source_ref, source_url]
+  reviewed_at: 2026-12-15

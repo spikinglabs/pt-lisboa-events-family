@@ -1,0 +1,6 @@
+url: https://dados.cm-lisboa.pt/en/dataset/agenda-cultural-de-lisboa
+checked_at: 2026-12-15
+publisher: Câmara Municipal de Lisboa
+license: CC BY 4.0 for the dataset "Agenda Cultural de Lisboa"; the record names https://www.agendalx.pt/wp-json/agendalx/v1/events as the JSON resource.
+robots: https://www.agendalx.pt/robots.txt allows User-agent * on / with "Content-Signal: search=yes, ai-train=no, use=reference". It disallows named AI crawlers. Scheduled collection runs no model and uses the user agent in gleanyard.yaml; the data is used for reference and search, never AI training.
+reading: Facts and short descriptions may be republished with attribution. No images are kept.

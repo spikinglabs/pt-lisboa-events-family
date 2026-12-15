@@ -1,0 +1,13 @@
+# Project settings. See https://gleanyard.kausalflow.com/
+schema_version: 1
+user_agent: "wayfacts-pt-lisboa-events-family (+https://github.com/spikinglabs/pt-lisboa-events-family)"
+excluded_hosts: []        # hosts research must not propose
+export_csv: exports/records.csv
+export_sort: [start_date, title]
+dataherb:                 # lists this project in the Wayfacts catalog
+  id: "pt-lisboa-events-family"
+  name: "Lisbon family events"
+  description: "Events in Lisbon that the city's culture agenda marks for children or families: dates, venue, category and whether they are free. Helps decide what to do with children on a given day."
+  tags: [wayfacts, country-pt, place-lisboa, domain-events, family, children]
+  owner: "Wayfacts (spikinglabs)"
+  expected_interval: P1D

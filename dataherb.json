@@ -1,0 +1,221 @@
+{
+  "spec": "dataherb/v2",
+  "id": "pt-lisboa-events-family",
+  "name": "Lisbon family events",
+  "description": "Events in Lisbon that the city's culture agenda marks for children or families: dates, venue, category and whether they are free. Helps decide what to do with children on a given day.",
+  "tags": [
+    "wayfacts",
+    "country-pt",
+    "place-lisboa",
+    "domain-events",
+    "family",
+    "children"
+  ],
+  "owner": "Wayfacts (spikinglabs)",
+  "license": "CC-BY-4.0",
+  "classification": "public",
+  "update_frequency": "P1D",
+  "status_job": "pt-lisboa-events-family",
+  "datapackage": {
+    "resources": [
+      {
+        "name": "records",
+        "path": "exports/records.jsonl",
+        "format": "ndjson",
+        "mediatype": "application/x-ndjson",
+        "rows": 38,
+        "bytes": 42967,
+        "schema": {
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "description": "Stable record id."
+            },
+            {
+              "name": "title",
+              "type": "string",
+              "description": "Title in Portuguese, as published."
+            },
+            {
+              "name": "subtitle",
+              "type": "string"
+            },
+            {
+              "name": "start_date",
+              "type": "date",
+              "description": "First date still to come (the source rolls this forward)."
+            },
+            {
+              "name": "end_date",
+              "type": "date",
+              "description": "Last date of the event."
+            },
+            {
+              "name": "dates_text",
+              "type": "string",
+              "description": "Dates as the source writes them, in Portuguese."
+            },
+            {
+              "name": "times_text",
+              "type": "string",
+              "description": "Times as the source writes them."
+            },
+            {
+              "name": "venue",
+              "type": "array",
+              "description": "Venue names."
+            },
+            {
+              "name": "categories",
+              "type": "array",
+              "description": "Agenda categories (teatro, música, ciências...)."
+            },
+            {
+              "name": "tags",
+              "type": "array",
+              "description": "Agenda tags (gratuito, natal, ar livre...)."
+            },
+            {
+              "name": "audience",
+              "type": "string",
+              "description": "Who the event is for, from the source's audience field or tags."
+            },
+            {
+              "name": "price_category",
+              "type": "string",
+              "description": "free, value (paid, see the source page) or unknown."
+            },
+            {
+              "name": "description",
+              "type": "string",
+              "description": "Short description in Portuguese, as published."
+            },
+            {
+              "name": "source_ref",
+              "type": "string",
+              "description": "Event id in Agenda Cultural de Lisboa."
+            },
+            {
+              "name": "source_url",
+              "type": "string"
+            },
+            {
+              "name": "_source",
+              "type": "object",
+              "description": "Provenance: source_id, url, retrieved_at, mode, attribution."
+            }
+          ],
+          "primaryKey": "id"
+        }
+      },
+      {
+        "name": "records-csv",
+        "path": "exports/records.csv",
+        "format": "csv",
+        "mediatype": "text/csv",
+        "encoding": "utf-8",
+        "rows": 38,
+        "schema": {
+          "fields": [
+            {
+              "name": "id",
+              "type": "string",
+              "description": "Stable record id."
+            },
+            {
+              "name": "title",
+              "type": "string",
+              "description": "Title in Portuguese, as published."
+            },
+            {
+              "name": "subtitle",
+              "type": "string"
+            },
+            {
+              "name": "start_date",
+              "type": "date",
+              "description": "First date still to come (the source rolls this forward)."
+            },
+            {
+              "name": "end_date",
+              "type": "date",
+              "description": "Last date of the event."
+            },
+            {
+              "name": "dates_text",
+              "type": "string",
+              "description": "Dates as the source writes them, in Portuguese."
+            },
+            {
+              "name": "times_text",
+              "type": "string",
+              "description": "Times as the source writes them."
+            },
+            {
+              "name": "venue",
+              "type": "string",
+              "description": "Venue names."
+            },
+            {
+              "name": "categories",
+              "type": "string",
+              "description": "Agenda categories (teatro, música, ciências...)."
+            },
+            {
+              "name": "tags",
+              "type": "string",
+              "description": "Agenda tags (gratuito, natal, ar livre...)."
+            },
+            {
+              "name": "audience",
+              "type": "string",
+              "description": "Who the event is for, from the source's audience field or tags."
+            },
+            {
+              "name": "price_category",
+              "type": "string",
+              "description": "free, value (paid, see the source page) or unknown."
+            },
+            {
+              "name": "description",
+              "type": "string",
+              "description": "Short description in Portuguese, as published."
+            },
+            {
+              "name": "source_ref",
+              "type": "string",
+              "description": "Event id in Agenda Cultural de Lisboa."
+            },
+            {
+              "name": "source_url",
+              "type": "string"
+            },
+            {
+              "name": "_source",
+              "type": "string",
+              "description": "Id of the row's source."
+            },
+            {
+              "name": "_source_url",
+              "type": "string",
+              "description": "Page the row was read from."
+            },
+            {
+              "name": "_attribution",
+              "type": "string",
+              "description": "Required attribution."
+            },
+            {
+              "name": "_license",
+              "type": "string",
+              "description": "Licence of the source."
+            }
+          ],
+          "primaryKey": "id"
+        },
+        "bytes": 24882
+      }
+    ]
+  }
+}

@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T15:07:09.899731Z",
+  "generated_at": "2026-12-16T15:57:59.672474Z",
   "schema_name": "family-event",
-  "healthy": true,
+  "healthy": false,
   "sources": [
     {
       "id": "agendalx",
       "enabled": true,
-      "health": "ok",
-      "checked_at": "2026-12-15T15:07:09.899731Z",
-      "last_success_at": "2026-12-15T15:07:09.899731Z",
+      "health": "degraded",
+      "checked_at": "2026-12-16T15:57:59.672474Z",
+      "last_success_at": "2026-12-16T15:57:59.672474Z",
       "consecutive_failures": 0,
-      "records": 38,
-      "previous_records": null,
+      "records": 4,
+      "previous_records": 38,
       "rejections": 0,
-      "pages": 7,
+      "pages": 2,
       "model_calls": 0,
       "cost_eur": 0.0,
       "field_fill_rates": {
         "audience": 1.0,
-        "categories": 0.9473684210526315,
+        "categories": 1.0,
         "dates_text": 1.0,
         "description": 1.0,
         "end_date": 1.0,
@@ -27,13 +27,18 @@
         "source_ref": 1.0,
         "source_url": 1.0,
         "start_date": 1.0,
-        "subtitle": 0.5789473684210527,
         "tags": 1.0,
-        "times_text": 0.8157894736842105,
+        "times_text": 0.5,
         "title": 1.0,
         "venue": 1.0
       },
-      "warnings": [],
+      "warnings": [
+        {
+          "kind": "record_drop",
+          "message": "records fell from 38 to 4",
+          "field": null
+        }
+      ],
       "baseline_fill_rates": {
         "audience": 1.0,
         "categories": 0.9473684210526315,
@@ -51,12 +56,21 @@
         "venue": 1.0
       },
       "baseline_rejection_rate": 0.0,
-      "records_digest": "ecea4030927acbe8a0c776538edccb4233d5a1f18c87af0f7acddc8a56557972",
-      "records_changed_at": "2026-12-15T15:07:09.899731Z",
+      "records_digest": "007f23dca0b3278fb4ab454a6841854c42284c07dab76d225eb0b7fc3e91c4fd",
+      "records_changed_at": "2026-12-16T15:57:59.672474Z",
       "error_kind": null,
       "error": null,
-      "note": null,
-      "terms": null,
+      "note": "records fell from 38 to 4",
+      "terms": {
+        "reviewed_on": "2026-12-15",
+        "checked_at": "2026-12-16T15:58:00.459827Z",
+        "pages": {
+          "https://www.agendalx.pt/robots.txt": "6672aea44881a6f2240eecae62648a5ed204b5d5686a3794d78f8d6e09345867"
+        },
+        "changed": [],
+        "changed_at": null,
+        "errors": {}
+      },
       "recipe": null,
       "recipe_digest": null
     }

@@ -16,6 +16,8 @@
   "classification": "public",
   "update_frequency": "P1D",
   "status_job": "pt-lisboa-events-family",
+  "source": "git",
+  "uri": "https://github.com/spikinglabs/pt-lisboa-events-family",
   "datapackage": {
     "resources": [
       {
@@ -23,8 +25,8 @@
         "path": "exports/records.jsonl",
         "format": "ndjson",
         "mediatype": "application/x-ndjson",
-        "rows": 38,
-        "bytes": 42967,
+        "rows": 4,
+        "bytes": 4529,
         "schema": {
           "fields": [
             {
@@ -115,7 +117,7 @@
         "format": "csv",
         "mediatype": "text/csv",
         "encoding": "utf-8",
-        "rows": 38,
+        "rows": 4,
         "schema": {
           "fields": [
             {
@@ -214,7 +216,7 @@
           ],
           "primaryKey": "id"
         },
-        "bytes": 24882
+        "bytes": 2837
       }
     ]
   }

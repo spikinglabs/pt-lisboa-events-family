@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T15:57:59.672474Z",
+  "generated_at": "2026-12-17T11:40:19.976167Z",
   "schema_name": "family-event",
   "healthy": false,
   "sources": [
@@ -8,8 +8,8 @@
       "id": "agendalx",
       "enabled": true,
       "health": "degraded",
-      "checked_at": "2026-12-16T15:57:59.672474Z",
-      "last_success_at": "2026-12-16T15:57:59.672474Z",
+      "checked_at": "2026-12-17T11:40:19.976167Z",
+      "last_success_at": "2026-12-17T11:40:19.976167Z",
       "consecutive_failures": 0,
       "records": 4,
       "previous_records": 38,
@@ -56,8 +56,8 @@
         "venue": 1.0
       },
       "baseline_rejection_rate": 0.0,
-      "records_digest": "007f23dca0b3278fb4ab454a6841854c42284c07dab76d225eb0b7fc3e91c4fd",
-      "records_changed_at": "2026-12-16T15:57:59.672474Z",
+      "records_digest": "e9564fe317982f65551524634eec1ea888ceee98e2cece431173d768440f22d7",
+      "records_changed_at": "2026-12-17T11:40:19.976167Z",
       "error_kind": null,
       "error": null,
       "note": "records fell from 38 to 4",

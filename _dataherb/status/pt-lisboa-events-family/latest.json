@@ -17,24 +17,24 @@
     "url": "https://github.com/spikinglabs/pt-lisboa-events-family"
   },
   "run": {
-    "id": "49839523592-1",
+    "id": "50044307130-1",
     "status": "success",
-    "started_at": "2026-12-16T15:57:54Z",
-    "finished_at": "2026-12-16T15:57:59Z",
-    "duration_seconds": 4.778,
+    "started_at": "2026-12-17T11:40:15Z",
+    "finished_at": "2026-12-17T11:40:19Z",
+    "duration_seconds": 4.047,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/49839523592"
+    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/50044307130"
   },
   "last_success": {
-    "id": "49839523592-1",
+    "id": "50044307130-1",
     "status": "success",
-    "started_at": "2026-12-16T15:57:54Z",
-    "finished_at": "2026-12-16T15:57:59Z",
-    "duration_seconds": 4.778,
+    "started_at": "2026-12-17T11:40:15Z",
+    "finished_at": "2026-12-17T11:40:19Z",
+    "duration_seconds": 4.047,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/49839523592"
+    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/50044307130"
   },
   "datasets": [
     {
@@ -69,5 +69,5 @@
     "name": "gleanyard",
     "version": "0.14.1"
   },
-  "written_at": "2026-12-16T15:57:59Z"
+  "written_at": "2026-12-17T11:40:19Z"
 }

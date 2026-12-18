@@ -1,0 +1,73 @@
+{
+  "spec": "dataherb.status/v1",
+  "job": {
+    "id": "pt-lisboa-events-family",
+    "name": "Lisbon family events",
+    "orchestrator": "github-actions",
+    "expected_interval": "P1D",
+    "owner": "Wayfacts (spikinglabs)",
+    "tags": [
+      "wayfacts",
+      "country-pt",
+      "place-lisboa",
+      "domain-events",
+      "family",
+      "children"
+    ],
+    "url": "https://github.com/spikinglabs/pt-lisboa-events-family"
+  },
+  "run": {
+    "id": "50284024167-1",
+    "status": "success",
+    "started_at": "2026-12-18T11:17:09Z",
+    "finished_at": "2026-12-18T11:17:14Z",
+    "duration_seconds": 4.752,
+    "attempt": 1,
+    "trigger": "schedule",
+    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/50284024167"
+  },
+  "last_success": {
+    "id": "50284024167-1",
+    "status": "success",
+    "started_at": "2026-12-18T11:17:09Z",
+    "finished_at": "2026-12-18T11:17:14Z",
+    "duration_seconds": 4.752,
+    "attempt": 1,
+    "trigger": "schedule",
+    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/50284024167"
+  },
+  "datasets": [
+    {
+      "id": "pt-lisboa-events-family",
+      "rows": 5
+    }
+  ],
+  "checks": [
+    {
+      "name": "agendalx",
+      "status": "fail",
+      "value": 5,
+      "message": "degraded: records fell from 38 to 5"
+    },
+    {
+      "name": "agendalx/record_drop",
+      "status": "warn",
+      "message": "records fell from 38 to 5"
+    }
+  ],
+  "metrics": {
+    "sources": 1,
+    "sources_failing": 0,
+    "sources_degraded": 1,
+    "records": 5,
+    "rejections": 0,
+    "pages": 2,
+    "model_calls": 0,
+    "cost_eur": 0.0
+  },
+  "producer": {
+    "name": "gleanyard",
+    "version": "0.14.1"
+  },
+  "written_at": "2026-12-18T11:17:14Z"
+}

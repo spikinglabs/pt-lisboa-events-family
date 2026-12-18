@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T11:40:19.976167Z",
+  "generated_at": "2026-12-18T11:17:14.067938Z",
   "schema_name": "family-event",
   "healthy": false,
   "sources": [
@@ -8,10 +8,10 @@
       "id": "agendalx",
       "enabled": true,
       "health": "degraded",
-      "checked_at": "2026-12-17T11:40:19.976167Z",
-      "last_success_at": "2026-12-17T11:40:19.976167Z",
+      "checked_at": "2026-12-18T11:17:14.067938Z",
+      "last_success_at": "2026-12-18T11:17:14.067938Z",
       "consecutive_failures": 0,
-      "records": 4,
+      "records": 5,
       "previous_records": 38,
       "rejections": 0,
       "pages": 2,
@@ -28,14 +28,14 @@
         "source_url": 1.0,
         "start_date": 1.0,
         "tags": 1.0,
-        "times_text": 0.5,
+        "times_text": 0.6,
         "title": 1.0,
         "venue": 1.0
       },
       "warnings": [
         {
           "kind": "record_drop",
-          "message": "records fell from 38 to 4",
+          "message": "records fell from 38 to 5",
           "field": null
         }
       ],
@@ -56,11 +56,11 @@
         "venue": 1.0
       },
       "baseline_rejection_rate": 0.0,
-      "records_digest": "e9564fe317982f65551524634eec1ea888ceee98e2cece431173d768440f22d7",
-      "records_changed_at": "2026-12-17T11:40:19.976167Z",
+      "records_digest": "a544572b3c7c20726dcaa33d41243c1532c311244fea43822d792a53015f00ff",
+      "records_changed_at": "2026-12-18T11:17:14.067938Z",
       "error_kind": null,
       "error": null,
-      "note": "records fell from 38 to 4",
+      "note": "records fell from 38 to 5",
       "terms": {
         "reviewed_on": "2026-12-15",
         "checked_at": "2026-12-16T15:58:00.459827Z",

@@ -17,51 +17,51 @@
     "url": "https://github.com/spikinglabs/pt-lisboa-events-family"
   },
   "run": {
-    "id": "50615390787-1",
+    "id": "50805584802-1",
     "status": "success",
-    "started_at": "2026-12-20T10:49:09Z",
-    "finished_at": "2026-12-20T10:49:18Z",
-    "duration_seconds": 8.754,
+    "started_at": "2026-12-21T12:57:32Z",
+    "finished_at": "2026-12-21T12:57:38Z",
+    "duration_seconds": 6.068,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/50615390787"
+    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/50805584802"
   },
   "last_success": {
-    "id": "50615390787-1",
+    "id": "50805584802-1",
     "status": "success",
-    "started_at": "2026-12-20T10:49:09Z",
-    "finished_at": "2026-12-20T10:49:18Z",
-    "duration_seconds": 8.754,
+    "started_at": "2026-12-21T12:57:32Z",
+    "finished_at": "2026-12-21T12:57:38Z",
+    "duration_seconds": 6.068,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/50615390787"
+    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/50805584802"
   },
   "datasets": [
     {
       "id": "pt-lisboa-events-family",
-      "rows": 28
+      "rows": 8
     }
   ],
   "checks": [
     {
       "name": "agendalx",
       "status": "fail",
-      "value": 28,
-      "message": "degraded: records fell from 40 to 28"
+      "value": 8,
+      "message": "degraded: records fell from 40 to 8"
     },
     {
       "name": "agendalx/record_drop",
       "status": "warn",
-      "message": "records fell from 40 to 28"
+      "message": "records fell from 40 to 8"
     }
   ],
   "metrics": {
     "sources": 1,
     "sources_failing": 0,
     "sources_degraded": 1,
-    "records": 28,
+    "records": 8,
     "rejections": 0,
-    "pages": 4,
+    "pages": 3,
     "model_calls": 0,
     "cost_eur": 0.0
   },
@@ -69,5 +69,5 @@
     "name": "gleanyard",
     "version": "0.14.1"
   },
-  "written_at": "2026-12-20T10:49:18Z"
+  "written_at": "2026-12-21T12:57:38Z"
 }

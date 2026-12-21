@@ -4,6 +4,1242 @@
   "description": "Records added, changed or removed in the last 30 days, filtered by each source's rights.",
   "items": [
     {
+      "id": "rec_b458c76a63db5c406f67:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 244425",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_b458c76a63db5c406f67",
+          "title": "Pê i o Aúuuuuuu",
+          "subtitle": "A partir de \"Pedro e o lobo\"",
+          "start_date": "2026-12-20",
+          "end_date": "2027-01-31",
+          "dates_text": "25 outubro 2026 a 31 janeiro 2027",
+          "times_text": "dom: 9h30",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "música"
+          ],
+          "tags": [
+            "bebés",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Pê i o Aúuuuuuu é uma viagem rítmica, sensorial e musical pela obra O Pedro e o Lobo , de Sergei Prokofiev, pensada para a primeira infância. Através da voz, do corpo, do moviment...",
+          "source_ref": "244425",
+          "source_url": "https://www.agendalx.pt/events/event/pe-i-o-auuuuuuu/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3",
+            "retrieved_at": "2026-12-20T10:49:15.624348+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:43.088047+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3"
+    },
+    {
+      "id": "rec_8300dae8108f9cfafb59:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 244302",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_8300dae8108f9cfafb59",
+          "title": "Branca de Neve",
+          "subtitle": "Paulo Cintrão",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "4 outubro a 20 dezembro 2026",
+          "times_text": "dom: 11h",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Branca de Neve está prestes a fazer 18 anos quando a Rainha descobre, através do Espelho, que já não é a mulher mais bonita do reino. Furiosa, decide livrar-se da enteada. Mas esta não é uma Br...",
+          "source_ref": "244302",
+          "source_url": "https://www.agendalx.pt/events/event/branca-de-neve/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3",
+            "retrieved_at": "2026-12-20T10:49:15.624348+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:43.088047+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3"
+    },
+    {
+      "id": "rec_c4e301ce70bd03992c3c:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 245748",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_c4e301ce70bd03992c3c",
+          "title": "O Tal Natal, Que Tal?",
+          "subtitle": "Byfurcação Teatro",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "1 novembro a 20 dezembro 2026",
+          "times_text": "dom: 15h",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Este Natal, a fábrica do Pai Natal está um verdadeiro caos! Os presentes estão por embrulhar, os duendes andam numa correria, o Pai Natal perdeu a sua lista e, para complicar tudo, Rodolfo, a famos...",
+          "source_ref": "245748",
+          "source_url": "https://www.agendalx.pt/events/event/o-tal-natal-que-tal/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3",
+            "retrieved_at": "2026-12-20T10:49:15.624348+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:43.088047+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3"
+    },
+    {
+      "id": "rec_4692864a543b28b2f7c4:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 246636",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_4692864a543b28b2f7c4",
+          "title": "O Espírito da Rã Azul e outros contos",
+          "subtitle": "Companhia do Chapitô",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "3 dezembro a 20 dezembro 2026",
+          "times_text": "qui: 21h; sex: 21h; sáb: 21h; dom: 17h",
+          "venue": [
+            "Chapitô"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "+6",
+            "comédia",
+            "Companhia do Chapitô",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Têm sido anos e anos a brincar aos clássicos da dramaturgia ocidental, de Édipo a Hamlet, mas, desta vez, a Companhia do Chapitô promete surpreender levando-nos ao distante Japão e à descoberta...",
+          "source_ref": "246636",
+          "source_url": "https://www.agendalx.pt/events/event/o-espirito-da-ra-azul-e-outros-contos-2/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3",
+            "retrieved_at": "2026-12-20T10:49:15.624348+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:41.126501+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3"
+    },
+    {
+      "id": "rec_e72fe7235ebdfabb4bea:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 245770",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_e72fe7235ebdfabb4bea",
+          "title": "FAME Jr.",
+          "subtitle": "GTI Animarte",
+          "start_date": "2026-12-20",
+          "end_date": "2027-01-24",
+          "dates_text": "21 novembro 2026 a 24 janeiro 2027",
+          "venue": [
+            "Teatro da Comuna"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Depois do sucesso da série televisiva e do filme, chega agora ao Teatro da Comuna FAME Jr . , um espetáculo musical vibrante e cheio de energia, que...",
+          "source_ref": "245770",
+          "source_url": "https://www.agendalx.pt/events/event/fame-jr/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3",
+            "retrieved_at": "2026-12-20T10:49:15.624348+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:41.126501+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3"
+    },
+    {
+      "id": "rec_28466f7e8e6291ff5014:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 248251",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_28466f7e8e6291ff5014",
+          "title": "24 horas para (tentar) salvar o Natal",
+          "subtitle": "Musical",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "12 dezembro a 20 dezembro 2026",
+          "times_text": "sáb: 15h; dom: 11h",
+          "venue": [
+            "Auditório Carlos Paredes"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Na Oficina do Natal, tudo parece estar pronto para a grande noite. Tudo… menos um presente.\n\nQuando a Elfa Nica e o Elfo Azevinho descobrem que a carta de Alice desapareceu e ninguém sabe o que e...",
+          "source_ref": "248251",
+          "source_url": "https://www.agendalx.pt/events/event/24-horas-para-tentar-salvar-o-natal/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3",
+            "retrieved_at": "2026-12-20T10:49:15.624348+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:41.126501+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3"
+    },
+    {
+      "id": "rec_4269a3ea9b0f665cd825:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 248302",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_4269a3ea9b0f665cd825",
+          "title": "Vale a pena partilhar",
+          "subtitle": "Festival PLAY",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "19 dezembro a 20 dezembro 2026",
+          "times_text": "16h30",
+          "venue": [
+            "LU.CA - Teatro Luís de Camões"
+          ],
+          "categories": [
+            "cinema"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Entre encontros inesper...",
+          "source_ref": "248302",
+          "source_url": "https://www.agendalx.pt/events/event/vale-a-pena-partilhar/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3",
+            "retrieved_at": "2026-12-20T10:49:15.624348+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:41.126501+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3"
+    },
+    {
+      "id": "rec_14e0bb28fd1d3073140f:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 246402",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_14e0bb28fd1d3073140f",
+          "title": "A Menina que queria Ser Pirata",
+          "subtitle": "Ondjaki e Miguel Sermão",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "7 novembro a 20 dezembro 2026",
+          "times_text": "sáb: 11h; dom: 11h",
+          "venue": [
+            "Teatro da Comuna"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "Comuna",
+            "crianças",
+            "escolas",
+            "famílias",
+            "Ondjaki"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Com texto original do escritor angolano Ondjaki e de Miguel Sermão, e encenação de Miguel Sermão, o espetáculo acompanha a aventura de Martina, na sua viagem de descoberta e superação a bordo d...",
+          "source_ref": "246402",
+          "source_url": "https://www.agendalx.pt/events/event/a-menina-que-queria-ser-pirata/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-20T10:49:14.000641+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:41.126501+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_b315f8d1358cd105eae2:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 245736",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_b315f8d1358cd105eae2",
+          "title": "A Magia da Estrelinha de Natal",
+          "subtitle": "bYfurcação Teatro",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "1 novembro a 20 dezembro 2026",
+          "times_text": "dom: 9h30",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "bebés",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "A Magia da Estrelinha de Natal é uma peça sensorial e visual criada especialmente para bebés, oferecendo uma experiência envolvente e delicada, onde o mundo mágico do Natal é revelado a...",
+          "source_ref": "245736",
+          "source_url": "https://www.agendalx.pt/events/event/a-magia-da-estrelinha-de-natal/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-20T10:49:14.000641+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:43.088047+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_73d87890283eec9c7f57:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 244388",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_73d87890283eec9c7f57",
+          "title": "O Segredo da Avó",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "1 novembro a 20 dezembro 2026",
+          "times_text": "dom: 11h30",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "E se a tua avó guardasse um segredo que ninguém conhece?\nO Neto vai passar mais um verão a casa da avó. Entre guerras de mangueira, bolas de sabão e noites a contar estrelas, há um mistério qu...",
+          "source_ref": "244388",
+          "source_url": "https://www.agendalx.pt/events/event/o-segredo-da-avo/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-20T10:49:14.000641+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:43.088047+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_95b98706905f9e3c5086:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 248725",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_95b98706905f9e3c5086",
+          "title": "Pólo Norte – A Descoberta do Natal",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "20 dezembro 2026",
+          "times_text": "11h00",
+          "venue": [
+            "Turim - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "cinema"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Quando Kai, o melhor amigo de Gerda, desaparece sem deixar rasto, ela recusa-se a desistir e parte numa viagem rumo ao Norte. Mas há alguém que a observa secretamente: a Rainha da Neve e o seu apren...",
+          "source_ref": "248725",
+          "source_url": "https://www.agendalx.pt/events/event/polo-norte-a-descoberta-do-natal/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-20T10:49:14.000641+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:43.088047+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_7bfd07c7d2358464afde:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 244431",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_7bfd07c7d2358464afde",
+          "title": "O grilo do Pai Natal",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "28 novembro a 20 dezembro 2026",
+          "times_text": "sáb: 17h30; dom: 17h30",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Algures no interior das montanhas de neve, por entre bosques de presentes, grutas de rabanadas e penhascos de bolo-rei, existe uma biblioteca. E como em todas as bibliotecas, há um bibliotecário. Ne...",
+          "source_ref": "244431",
+          "source_url": "https://www.agendalx.pt/events/event/o-grilo-do-pai-natal/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-20T10:49:14.000641+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:39.076590+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_62dbfe1d9d2bc6f547dd:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 244093",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_62dbfe1d9d2bc6f547dd",
+          "title": "Mowgli - O Livro da Selva",
+          "subtitle": "Um musical verde",
+          "start_date": "2026-12-20",
+          "end_date": "2027-05-30",
+          "dates_text": "24 outubro 2026 a 30 maio 2027",
+          "times_text": "sáb: 15h; dom: 11h",
+          "venue": [
+            "Teatro Armando Cortez"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "escolas",
+            "famílias",
+            "teatro infantil de lisboa"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "A selva de Rudyard Kipling ganha uma nova vida em palco com Mowgli – O Livro da Selva , a nova produção do TIL – Teatro Infantil de Lisboa. Pensado para o público infantojuvenil, este m...",
+          "source_ref": "244093",
+          "source_url": "https://www.agendalx.pt/events/event/mowgli-o-livro-da-selva/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-20T10:49:14.000641+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:39.076590+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_04db6dfa1be0aae31215:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 248128",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_04db6dfa1be0aae31215",
+          "title": "O Natal dos Festivais",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "20 dezembro 2026",
+          "times_text": "dom: 10h-17h",
+          "venue": [
+            "Cinema São Jorge"
+          ],
+          "categories": [
+            "cinema"
+          ],
+          "tags": [
+            "crianças",
+            "Doclisboa",
+            "famílias",
+            "IndieLisboa",
+            "MONSTRA",
+            "Motelx",
+            "Natal",
+            "olhares do mediterrâneo",
+            "play",
+            "sessão especial"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Pela primeira vez, seis festivais de cinema – Doclisboa, IndieLisboa, MONSTRA, MOTELX, Olhares do Mediterrâneo e PLAY – juntam-se no Cinema São Jorge para um programa dedicado a crianças (M/3)...",
+          "source_ref": "248128",
+          "source_url": "https://www.agendalx.pt/events/event/o-natal-dos-festivais/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-20T10:49:14.000641+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:43.088047+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_c9f55c14d8672e7ca9c6:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 246838",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_c9f55c14d8672e7ca9c6",
+          "title": "Bli",
+          "subtitle": "Carlos J. Pessoa",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "12 dezembro a 20 dezembro 2026",
+          "times_text": "sáb: 11h; dom: 11h",
+          "venue": [
+            "Teatro Taborda"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Uma caixa de cartão, um som e uma palavra sem significado aparente: Bli. É a partir deste jogo inaugural que Carlos J. Pessoa constrói um espetáculo de cenas-relâmpago, onde a linguagem se invent...",
+          "source_ref": "246838",
+          "source_url": "https://www.agendalx.pt/events/event/bli/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-20T10:49:14.000641+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:39.076590+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_b05eb2194baf83dc6ac7:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 248353",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_b05eb2194baf83dc6ac7",
+          "title": "Panda e os Caricas",
+          "subtitle": "O Mundo da Magia",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20",
+          "dates_text": "19 dezembro a 20 dezembro 2026",
+          "times_text": "sáb: 11h, 15h, 18h; dom: 11h, 15h",
+          "venue": [
+            "Sagres Campo Pequeno"
+          ],
+          "categories": [
+            "música"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "O Panda e os Caricas chegam à Escola de Magia para se tornarem Mágicos de verdade. Porém a Escola está assombrada! Uma “Varinha de Condão” com poderes sobrenaturais está prestes a cair nas m...",
+          "source_ref": "248353",
+          "source_url": "https://www.agendalx.pt/events/event/panda-e-os-caricas-4/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-20T10:49:14.000641+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:39.076590+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_4131f5cb6fafe27b13d9:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 247256",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_4131f5cb6fafe27b13d9",
+          "title": "Pocahontas",
+          "subtitle": "Filipe La Féria",
+          "start_date": "2026-12-20",
+          "end_date": "2027-01-31",
+          "dates_text": "21 novembro 2026 a 31 janeiro 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Teatro Politeama"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Filipe La Féria leva ao palco do Teatro Politeama uma nova pro...",
+          "source_ref": "247256",
+          "source_url": "https://www.agendalx.pt/events/event/pocahontas-2/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-20T10:49:14.000641+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:36.904177+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_d6ac4a25016e06bce129:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 244215",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_d6ac4a25016e06bce129",
+          "title": "Cinderela",
+          "subtitle": "O Musical",
+          "start_date": "2026-12-20",
+          "end_date": "2027-03-28",
+          "dates_text": "17 outubro 2026 a 28 março 2027",
+          "times_text": "sáb: 15h; dom: 11h",
+          "venue": [
+            "Academia de Santo Amaro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Depois do enorme sucesso de Rapunzel – O Musical e A Princesa da Neve – O Musical , chega uma nova superprodução para toda a família que dá vida a um dos con...",
+          "source_ref": "244215",
+          "source_url": "https://www.agendalx.pt/events/event/cinderela-6/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-20T10:49:11.997582+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:35.075241+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_c4257e46fa9bf6e5d7d2:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 242507",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_c4257e46fa9bf6e5d7d2",
+          "title": "Contar a floresta",
+          "start_date": "2026-12-20",
+          "end_date": "2027-05-23",
+          "dates_text": "13 setembro 2026 a 23 maio 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Parque Florestal de Monsanto - Centro de Interpretação de Monsanto"
+          ],
+          "categories": [
+            "literatura"
+          ],
+          "tags": [
+            "ar livre",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "O Contar a Floresta são pequenos passeios com uma sessão de contos na floresta para familias.\n\nEntra-se flore...",
+          "source_ref": "242507",
+          "source_url": "https://www.agendalx.pt/events/event/contar-a-floresta/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-20T10:49:11.997582+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:43.088047+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_95fc15fa43bfb3c2cf59:removed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Removed: 206049",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_95fc15fa43bfb3c2cf59",
+          "title": "A Fábrica da Eletricidade para os mais pequenos",
+          "start_date": "2026-12-20",
+          "end_date": "2027-12-26",
+          "dates_text": "1 agosto 2026 a 26 dezembro 2027",
+          "times_text": "sáb: 10h30; dom: 10h30",
+          "venue": [
+            "MAAT - Museu de Arte, Arquitetura e Tecnologia"
+          ],
+          "categories": [
+            "visitas guiadas"
+          ],
+          "tags": [
+            "crianças"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Para que serve a eletricidade? E como é que ela era aqui produzida? Quem tem entre 7 e 12 anos, ponha os capacetes e vão descobrir!\n\nVisita à Central Tejo, no âmbito da qual as crianças são c...",
+          "source_ref": "206049",
+          "source_url": "https://www.agendalx.pt/events/event/a-fabrica-da-eletricidade-para-os-mais-pequenos/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-20T10:49:11.997582+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:35.075241+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_de1d9bc70141f49fba92:changed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Changed: 248135",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_de1d9bc70141f49fba92",
+          "title": "Wonderland Lisboa 2026",
+          "start_date": "2026-12-21",
+          "end_date": "2027-01-03",
+          "dates_text": "27 novembro 2026 a 3 janeiro 2027",
+          "venue": [
+            "Parque Eduardo VII"
+          ],
+          "categories": [
+            "feiras"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "gratuito",
+            "jovens",
+            "Natal"
+          ],
+          "audience": "children",
+          "price_category": "free",
+          "description": "O Parque Eduardo VII volta a transformar-se num cenário de Natal com o regresso do Wonderland Lisboa, entre 27 de novembro de 2026 e 3 de janeiro de 2027. Com entrada gratuita, o evento promete diver...",
+          "source_ref": "248135",
+          "source_url": "https://www.agendalx.pt/events/event/wonderland-lisboa-2026/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-21T12:57:36.404266+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:39.076590+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_589287fff5253349521f:changed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Changed: 248377",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_589287fff5253349521f",
+          "title": "Os Reis mostram o Palácio da Ajuda",
+          "subtitle": "Especial Natal",
+          "start_date": "2026-12-21",
+          "end_date": "2026-12-29",
+          "dates_text": "5 dezembro a 29 dezembro 2026",
+          "times_text": "vários horários",
+          "venue": [
+            "Palácio Nacional da Ajuda"
+          ],
+          "categories": [
+            "visitas guiadas"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "É Natal no Palácio da Ajuda!\n\nEste ano, viva o espírito natalício de uma forma única. El Rei D. Luís e a Rainha D. Maria Pia abrem as portas do seu palácio para receber as famílias e visitan...",
+          "source_ref": "248377",
+          "source_url": "https://www.agendalx.pt/events/event/os-reis-mostram-o-palacio-da-ajuda-2/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-21T12:57:36.404266+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:39.076590+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_aaefd7cb5866ea9a9b38:changed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Changed: 248324",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_aaefd7cb5866ea9a9b38",
+          "title": "Luís de Matos Impossível ao vivo",
+          "subtitle": "Edição de 2026",
+          "start_date": "2026-12-21",
+          "end_date": "2027-01-10",
+          "dates_text": "17 dezembro 2026 a 10 janeiro 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Teatro Tivoli BBVA"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "“Luis de Matos Impossível Ao Vivo” , que em cada ano se reinventa com novo elenco e novas ilusões, reúne alguns dos mais notáveis mestres da magia contemporânea à escala global.\n\nC...",
+          "source_ref": "248324",
+          "source_url": "https://www.agendalx.pt/events/event/luis-de-matos-impossivel-ao-vivo/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-21T12:57:36.404266+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:39.076590+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_c3562b0b1af800f83c63:changed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Changed: 248293",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_c3562b0b1af800f83c63",
+          "title": "Circo de Natal",
+          "start_date": "2026-12-21",
+          "end_date": "2026-12-27",
+          "dates_text": "5 dezembro a 27 dezembro 2026",
+          "times_text": "vários horários",
+          "venue": [
+            "Coliseu dos Recreios"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "136 anos depois, a magia do Natal continua a acontecer no mesmo palco.\n\nO Circo de Natal regressa ao Coliseu dos Recreios para cumprir a mais antiga tradição da quadra em Lisboa: reunir famílias...",
+          "source_ref": "248293",
+          "source_url": "https://www.agendalx.pt/events/event/circo-de-natal-5/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-21T12:57:36.404266+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-19T10:45:39.076590+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_550e8b97350d9f9b2147:changed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Changed: 245761",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_550e8b97350d9f9b2147",
+          "title": "Uma Aventura - A Exposição",
+          "start_date": "2026-12-21",
+          "end_date": "2027-01-06",
+          "dates_text": "4 dezembro 2026 a 6 janeiro 2027",
+          "venue": [
+            "Centro Académico do Caleidoscópio"
+          ],
+          "categories": [
+            "literatura"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "gratuito",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "free",
+          "description": "Uma Aventura - A Exposição é composta por 69 capas de livros, em grandes formatos, e respetivas sinopses, bem como alguns painéis sobre as personagen...",
+          "source_ref": "245761",
+          "source_url": "https://www.agendalx.pt/events/event/uma-aventura-a-exposicao/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-21T12:57:34.398374+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-15T15:06:57.911326+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_f9eeeb84ec198908b4ae:changed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Changed: 245243",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_f9eeeb84ec198908b4ae",
+          "title": "Floresta: Uma Experiência de Raiz",
+          "start_date": "2026-12-21",
+          "end_date": "2027-09-30",
+          "dates_text": "24 outubro 2026 a 30 setembro 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Pavilhão do Conhecimento – Ciência Viva"
+          ],
+          "categories": [
+            "ciências"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "E se fosse possível entrar na floresta sem sair da cidade e explorá-la com todos os sentidos?\n\nA nova exposição do Pavilhão do Conhecimento, Floresta: Uma Experiência de Raiz , convida...",
+          "source_ref": "245243",
+          "source_url": "https://www.agendalx.pt/events/event/floresta-uma-experiencia-de-raiz/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-21T12:57:34.398374+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-15T15:06:57.911326+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_e5703547a44dde36d3bd:changed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Changed: 244100",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_e5703547a44dde36d3bd",
+          "title": "Antropo(cénico): No tempo dos Humanos",
+          "start_date": "2026-12-21",
+          "end_date": "2030-12-31",
+          "dates_text": "29 maio 2026 a 31 dezembro 2030",
+          "venue": [
+            "Museu Nacional de História Natural e da Ciência"
+          ],
+          "categories": [
+            "ciências"
+          ],
+          "tags": [
+            "ambiente",
+            "antropocénico",
+            "evolução",
+            "famílias",
+            "zoologia"
+          ],
+          "audience": "families",
+          "price_category": "value",
+          "description": "Uma exposição que, entre espécies, tempos e vestígios, interroga o lugar da humanidade no planeta. Do registo fóssil ao presente, cruzam-se evidências de transformação e perda: no centro da sa...",
+          "source_ref": "244100",
+          "source_url": "https://www.agendalx.pt/events/event/antropocenico-no-tempo-dos-humanos/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-21T12:57:34.398374+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-15T15:06:57.911326+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_437fb0ec114507a45a5a:changed:2026-12-21T12:57:38.407570+00:00",
+      "title": "Changed: 241248",
+      "date_published": "2026-12-21T12:57:38.407570+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_437fb0ec114507a45a5a",
+          "title": "A Maior Exposição de Modelos Feitos com Peças de LEGO® da Europa",
+          "start_date": "2026-12-21",
+          "end_date": "2027-01-10",
+          "dates_text": "25 julho 2026 a 10 janeiro 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Cordoaria Nacional"
+          ],
+          "categories": [
+            "artes"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "A maior exposição de modelos construídos com peças LEGO® da Europa chega à Cordoaria Nacional com uma edição totalmente...",
+          "source_ref": "241248",
+          "source_url": "https://www.agendalx.pt/events/event/a-maior-exposicao-de-modelos-feitos-com-pecas-de-lego-da-europa/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-21T12:57:34.398374+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-15T15:06:57.911326+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
       "id": "rec_4a3a15eddf956c916e11:removed:2026-12-20T10:49:18.004488+00:00",
       "title": "Removed: 249126",
       "date_published": "2026-12-20T10:49:18.004488+00:00",

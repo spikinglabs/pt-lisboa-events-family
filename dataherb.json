@@ -25,8 +25,8 @@
         "path": "exports/records.jsonl",
         "format": "ndjson",
         "mediatype": "application/x-ndjson",
-        "rows": 28,
-        "bytes": 31448,
+        "rows": 8,
+        "bytes": 9000,
         "schema": {
           "fields": [
             {
@@ -117,7 +117,7 @@
         "format": "csv",
         "mediatype": "text/csv",
         "encoding": "utf-8",
-        "rows": 28,
+        "rows": 8,
         "schema": {
           "fields": [
             {
@@ -216,7 +216,7 @@
           ],
           "primaryKey": "id"
         },
-        "bytes": 18167
+        "bytes": 5428
       }
     ]
   }

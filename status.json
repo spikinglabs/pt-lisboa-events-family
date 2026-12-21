@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T10:49:18.006257Z",
+  "generated_at": "2026-12-21T12:57:38.410539Z",
   "schema_name": "family-event",
   "healthy": false,
   "sources": [
@@ -8,18 +8,18 @@
       "id": "agendalx",
       "enabled": true,
       "health": "degraded",
-      "checked_at": "2026-12-20T10:49:18.006257Z",
-      "last_success_at": "2026-12-20T10:49:18.006257Z",
+      "checked_at": "2026-12-21T12:57:38.410539Z",
+      "last_success_at": "2026-12-21T12:57:38.410539Z",
       "consecutive_failures": 0,
-      "records": 28,
+      "records": 8,
       "previous_records": 40,
       "rejections": 0,
-      "pages": 4,
+      "pages": 3,
       "model_calls": 0,
       "cost_eur": 0.0,
       "field_fill_rates": {
         "audience": 1.0,
-        "categories": 0.9285714285714286,
+        "categories": 0.75,
         "dates_text": 1.0,
         "description": 1.0,
         "end_date": 1.0,
@@ -27,16 +27,16 @@
         "source_ref": 1.0,
         "source_url": 1.0,
         "start_date": 1.0,
-        "subtitle": 0.5714285714285714,
+        "subtitle": 0.25,
         "tags": 1.0,
-        "times_text": 0.8571428571428571,
+        "times_text": 0.625,
         "title": 1.0,
         "venue": 1.0
       },
       "warnings": [
         {
           "kind": "record_drop",
-          "message": "records fell from 40 to 28",
+          "message": "records fell from 40 to 8",
           "field": null
         }
       ],
@@ -57,11 +57,11 @@
         "venue": 1.0
       },
       "baseline_rejection_rate": 0.0,
-      "records_digest": "fa3349a8718fa7b81350dc120094957b29b94c4a146070c584a7e0b9b2f4cf71",
-      "records_changed_at": "2026-12-20T10:49:18.006257Z",
+      "records_digest": "495e0325f3128dd8f4b586b209fcf8bf040aa760c0a5461db6087676b2de04d6",
+      "records_changed_at": "2026-12-21T12:57:38.410539Z",
       "error_kind": null,
       "error": null,
-      "note": "records fell from 40 to 28",
+      "note": "records fell from 40 to 8",
       "terms": {
         "reviewed_on": "2026-12-15",
         "checked_at": "2026-12-16T15:58:00.459827Z",

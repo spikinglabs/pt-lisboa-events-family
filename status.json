@@ -1,44 +1,24 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T12:26:44.121730Z",
+  "generated_at": "2026-12-25T12:12:53.162464Z",
   "schema_name": "family-event",
   "healthy": false,
   "sources": [
     {
       "id": "agendalx",
       "enabled": true,
-      "health": "degraded",
-      "checked_at": "2026-12-24T12:26:44.121730Z",
+      "health": "failing",
+      "checked_at": "2026-12-25T12:12:53.162464Z",
       "last_success_at": "2026-12-24T12:26:44.121730Z",
-      "consecutive_failures": 0,
-      "records": 4,
-      "previous_records": 35,
+      "consecutive_failures": 1,
+      "records": 35,
+      "previous_records": null,
       "rejections": 0,
-      "pages": 2,
+      "pages": 0,
       "model_calls": 0,
       "cost_eur": 0.0,
-      "field_fill_rates": {
-        "audience": 1.0,
-        "categories": 1.0,
-        "dates_text": 1.0,
-        "description": 1.0,
-        "end_date": 1.0,
-        "price_category": 1.0,
-        "source_ref": 1.0,
-        "source_url": 1.0,
-        "start_date": 1.0,
-        "tags": 1.0,
-        "times_text": 0.5,
-        "title": 1.0,
-        "venue": 1.0
-      },
-      "warnings": [
-        {
-          "kind": "record_drop",
-          "message": "records fell from 35 to 4",
-          "field": null
-        }
-      ],
+      "field_fill_rates": {},
+      "warnings": [],
       "baseline_fill_rates": {
         "audience": 1.0,
         "categories": 0.9428571428571428,
@@ -58,9 +38,9 @@
       "baseline_rejection_rate": 0.0,
       "records_digest": "2e0175b918e02bbc8294b8df537a21bb52ff5d633c04ca9830ff6264ff37f25d",
       "records_changed_at": "2026-12-24T12:26:44.121730Z",
-      "error_kind": null,
-      "error": null,
-      "note": "records fell from 35 to 4",
+      "error_kind": "transport",
+      "error": "agendalx: RemoteProtocolError for https://www.agendalx.pt/robots.txt",
+      "note": null,
       "terms": {
         "reviewed_on": "2026-12-15",
         "checked_at": "2026-12-24T12:26:44.770887Z",

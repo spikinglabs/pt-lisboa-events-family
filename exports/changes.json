@@ -4,6 +4,1484 @@
   "description": "Records added, changed or removed in the last 30 days, filtered by each source's rights.",
   "items": [
     {
+      "id": "rec_550e8b97350d9f9b2147:changed:2026-12-26T11:40:38.091433+00:00",
+      "title": "Changed: 245761",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_550e8b97350d9f9b2147",
+          "title": "Uma Aventura - A Exposição",
+          "start_date": "2026-12-26",
+          "end_date": "2027-01-06",
+          "dates_text": "4 dezembro 2026 a 6 janeiro 2027",
+          "venue": [
+            "Centro Académico do Caleidoscópio"
+          ],
+          "categories": [
+            "literatura"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "gratuito",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "free",
+          "description": "Uma Aventura - A Exposição é composta por 69 capas de livros, em grandes formatos, e respetivas sinopses, bem como alguns painéis sobre as personagen...",
+          "source_ref": "245761",
+          "source_url": "https://www.agendalx.pt/events/event/uma-aventura-a-exposicao/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-26T11:40:24.096193+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-15T15:06:57.911326+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_f9eeeb84ec198908b4ae:changed:2026-12-26T11:40:38.091433+00:00",
+      "title": "Changed: 245243",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_f9eeeb84ec198908b4ae",
+          "title": "Floresta: Uma Experiência de Raiz",
+          "start_date": "2026-12-26",
+          "end_date": "2027-09-30",
+          "dates_text": "24 outubro 2026 a 30 setembro 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Pavilhão do Conhecimento – Ciência Viva"
+          ],
+          "categories": [
+            "ciências"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "E se fosse possível entrar na floresta sem sair da cidade e explorá-la com todos os sentidos?\n\nA nova exposição do Pavilhão do Conhecimento, Floresta: Uma Experiência de Raiz , convida...",
+          "source_ref": "245243",
+          "source_url": "https://www.agendalx.pt/events/event/floresta-uma-experiencia-de-raiz/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-26T11:40:24.096193+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-15T15:06:57.911326+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_e5703547a44dde36d3bd:changed:2026-12-26T11:40:38.091433+00:00",
+      "title": "Changed: 244100",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_e5703547a44dde36d3bd",
+          "title": "Antropo(cénico): No tempo dos Humanos",
+          "start_date": "2026-12-26",
+          "end_date": "2030-12-31",
+          "dates_text": "29 maio 2026 a 31 dezembro 2030",
+          "venue": [
+            "Museu Nacional de História Natural e da Ciência"
+          ],
+          "categories": [
+            "ciências"
+          ],
+          "tags": [
+            "ambiente",
+            "antropocénico",
+            "evolução",
+            "famílias",
+            "zoologia"
+          ],
+          "audience": "families",
+          "price_category": "value",
+          "description": "Uma exposição que, entre espécies, tempos e vestígios, interroga o lugar da humanidade no planeta. Do registo fóssil ao presente, cruzam-se evidências de transformação e perda: no centro da sa...",
+          "source_ref": "244100",
+          "source_url": "https://www.agendalx.pt/events/event/antropocenico-no-tempo-dos-humanos/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-26T11:40:24.096193+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-15T15:06:57.911326+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_437fb0ec114507a45a5a:changed:2026-12-26T11:40:38.091433+00:00",
+      "title": "Changed: 241248",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "changed",
+        "record": {
+          "id": "rec_437fb0ec114507a45a5a",
+          "title": "A Maior Exposição de Modelos Feitos com Peças de LEGO® da Europa",
+          "start_date": "2026-12-26",
+          "end_date": "2027-01-10",
+          "dates_text": "25 julho 2026 a 10 janeiro 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Cordoaria Nacional"
+          ],
+          "categories": [
+            "artes"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "A maior exposição de modelos construídos com peças LEGO® da Europa chega à Cordoaria Nacional com uma edição totalmente...",
+          "source_ref": "241248",
+          "source_url": "https://www.agendalx.pt/events/event/a-maior-exposicao-de-modelos-feitos-com-pecas-de-lego-da-europa/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-26T11:40:24.096193+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-15T15:06:57.911326+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        },
+        "fields": [
+          "start_date"
+        ]
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_46fb4d4715b9cd0727ba:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 10473",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_46fb4d4715b9cd0727ba",
+          "title": "Bobi, o cão salsicha",
+          "subtitle": "Palco de Chocolate",
+          "start_date": "2027-01-31",
+          "end_date": "2027-01-31",
+          "dates_text": "31 janeiro 2027",
+          "times_text": "10h30",
+          "venue": [
+            "Auditório do IPDJ – Parque das Nações"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "bebés",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Todos os cães gozam com o...",
+          "source_ref": "10473",
+          "source_url": "https://www.agendalx.pt/events/event/bobi-o-cao-salsicha/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=7",
+            "retrieved_at": "2026-12-26T11:40:36.096237+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:36.096237+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=7"
+    },
+    {
+      "id": "rec_4a3a15eddf956c916e11:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 249126",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_4a3a15eddf956c916e11",
+          "title": "Migrações",
+          "start_date": "2027-01-31",
+          "end_date": "2027-01-31",
+          "dates_text": "31 janeiro 2027",
+          "times_text": "dom: 10h30",
+          "venue": [
+            "Museu de Lisboa - Palácio Pimenta"
+          ],
+          "categories": [
+            "visitas guiadas"
+          ],
+          "tags": [
+            "+10",
+            "famílias",
+            "migrações"
+          ],
+          "audience": "families",
+          "price_category": "value",
+          "description": "Ao longo dos séculos, Lisboa foi moldada por sucessivos movimentos de pessoas, vindas de longe ou de perto, que deixaram marcas na cidade, nos seus espaços e nas suas vivências.\n\nNesta visita ori...",
+          "source_ref": "249126",
+          "source_url": "https://www.agendalx.pt/events/event/migracoes-2/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=7",
+            "retrieved_at": "2026-12-26T11:40:36.096237+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:36.096237+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=7"
+    },
+    {
+      "id": "rec_c4257e46fa9bf6e5d7d2:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 242507",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_c4257e46fa9bf6e5d7d2",
+          "title": "Contar a floresta",
+          "start_date": "2027-01-31",
+          "end_date": "2027-05-23",
+          "dates_text": "13 setembro 2026 a 23 maio 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Parque Florestal de Monsanto - Centro de Interpretação de Monsanto"
+          ],
+          "categories": [
+            "literatura"
+          ],
+          "tags": [
+            "ar livre",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "O Contar a Floresta são pequenos passeios com uma sessão de contos na floresta para familias.\n\nEntra-se flore...",
+          "source_ref": "242507",
+          "source_url": "https://www.agendalx.pt/events/event/contar-a-floresta/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=7",
+            "retrieved_at": "2026-12-26T11:40:36.096237+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:36.096237+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=7"
+    },
+    {
+      "id": "rec_adc72059cb5f080b5b88:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 229647",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_adc72059cb5f080b5b88",
+          "title": "Akai e Koku",
+          "subtitle": "Teatro para bebés",
+          "start_date": "2027-01-24",
+          "end_date": "2027-01-31",
+          "dates_text": "24 janeiro a 31 janeiro 2027",
+          "times_text": "dom: 11h",
+          "venue": [
+            "Casa do Coreto"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "bebés",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Akai, o vermelho equilibrista, gosta de linhas que o deixam baloiçar, de linhas que se transformam e o deixam viajar. Linhas que formam círculos e adoram rol...",
+          "source_ref": "229647",
+          "source_url": "https://www.agendalx.pt/events/event/akai-e-koku/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6",
+            "retrieved_at": "2026-12-26T11:40:34.099878+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:34.099878+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6"
+    },
+    {
+      "id": "rec_b4f8b31e9c7780f86525:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 249223",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_b4f8b31e9c7780f86525",
+          "title": "SOMinhA",
+          "start_date": "2027-01-24",
+          "end_date": "2027-01-24",
+          "dates_text": "24 janeiro 2027",
+          "times_text": "14h00",
+          "venue": [
+            "A Voz do Operário"
+          ],
+          "categories": [
+            "música"
+          ],
+          "tags": [
+            "crianças"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Esta é a primeira edição do SOMinhA, o irmão mais novo do SOMA, projeto de Diana Castro que põe desconhecidos a cantarem uma música juntos. No dia 24 de janeiro, antes da edi\u0002ção dos adultos (...",
+          "source_ref": "249223",
+          "source_url": "https://www.agendalx.pt/events/event/sominha/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6",
+            "retrieved_at": "2026-12-26T11:40:34.099878+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:34.099878+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6"
+    },
+    {
+      "id": "rec_8a59804670a37345280c:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 56889",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_8a59804670a37345280c",
+          "title": "Os Três Porquinhos",
+          "subtitle": "Palco de Chocolate",
+          "start_date": "2027-01-24",
+          "end_date": "2027-01-24",
+          "dates_text": "24 janeiro 2027",
+          "times_text": "10h30",
+          "venue": [
+            "Auditório do IPDJ – Parque das Nações"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "bebés",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "O porquinho Quico está muito feliz. A mãe dele está gravida e vai ter dois manos gémeos. Ele vai ser o mano mais velho e isso é muito importante! Entre brincadeiras, danças e toalhas novas de D...",
+          "source_ref": "56889",
+          "source_url": "https://www.agendalx.pt/events/event/os-tres-porquinhos-5/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6",
+            "retrieved_at": "2026-12-26T11:40:34.099878+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:34.099878+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6"
+    },
+    {
+      "id": "rec_d7dac2512bc61606ba04:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 249226",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_d7dac2512bc61606ba04",
+          "title": "Ouvir duas vezes - O Carnaval dos Animais",
+          "subtitle": "Concerto para famílias",
+          "start_date": "2027-01-23",
+          "end_date": "2027-01-23",
+          "dates_text": "23 janeiro 2027",
+          "times_text": "15h00",
+          "venue": [
+            "Reitoria da Universidade Nova de Lisboa"
+          ],
+          "categories": [
+            "música"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "N’ O Carnaval dos Animais a bicharada não sobe ao palco, mas os instrumentos dão-lhe vida. Ilustram a altivez d...",
+          "source_ref": "249226",
+          "source_url": "https://www.agendalx.pt/events/event/ouvir-duas-vezes-o-carnaval-dos-animais/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6",
+            "retrieved_at": "2026-12-26T11:40:34.099878+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:34.099878+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6"
+    },
+    {
+      "id": "rec_446ccf005579f2e8a75d:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 249220",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_446ccf005579f2e8a75d",
+          "title": "O Cinema começa aqui",
+          "start_date": "2027-01-16",
+          "end_date": "2027-01-16",
+          "dates_text": "16 janeiro 2027",
+          "times_text": "10h30",
+          "venue": [
+            "Prosa - Plataforma Cultural"
+          ],
+          "categories": [
+            "cinema"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "A Prosa Plataforma Cultural continua a aproximar as novas gerações da arte cinematográfica com O Cinema Começa Aqui , um ciclo mensal de cinema para crianças dos 6 aos 12 anos e res\u0002petiv...",
+          "source_ref": "249220",
+          "source_url": "https://www.agendalx.pt/events/event/o-cinema-comeca-aqui-2/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6",
+            "retrieved_at": "2026-12-26T11:40:34.099878+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:34.099878+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6"
+    },
+    {
+      "id": "rec_5f8f71f510146a854dcf:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 249072",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_5f8f71f510146a854dcf",
+          "title": "Filminhos Infantis à Solta Pelo País",
+          "subtitle": "em janeiro",
+          "start_date": "2027-01-16",
+          "end_date": "2027-01-31",
+          "dates_text": "16 janeiro a 31 janeiro 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Auditório da Biblioteca Orlando Ribeiro",
+            "Biblioteca de Alcântara - José Dias Coelho",
+            "Goethe-Institut",
+            "Turim - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "cinema"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Em janeiro, dão-se as boas-vindas ao novo ano percorrendo florestas e paisagens, numa animação acerca da amizade entre dois passarinhos. De seguida, um guarda-florestal encontra uma pilha de lixo d...",
+          "source_ref": "249072",
+          "source_url": "https://www.agendalx.pt/events/event/249072/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6",
+            "retrieved_at": "2026-12-26T11:40:34.099878+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:34.099878+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=6"
+    },
+    {
+      "id": "rec_69282c527df18f59fb9f:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 248631",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_69282c527df18f59fb9f",
+          "title": "Cine Alegria",
+          "subtitle": "'Fado, História d'uma Cantadeira' de Perdigão Queiroga",
+          "start_date": "2027-01-11",
+          "end_date": "2027-01-11",
+          "dates_text": "11 janeiro 2027",
+          "times_text": "seg: 14h15",
+          "venue": [
+            "Quinta Alegre - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "cinema"
+          ],
+          "tags": [
+            "ciclo",
+            "crianças",
+            "famílias",
+            "gratuito",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "free",
+          "description": "Uma vez por mês, a Cinemateca Júnior sai de casa e muda-se para a Quinta Alegre, com filmes e histórias divertidas, emocionantes, maravilhosas, que quando vistas no cinema também servem para lembr...",
+          "source_ref": "248631",
+          "source_url": "https://www.agendalx.pt/events/event/cine-alegria-11/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5",
+            "retrieved_at": "2026-12-26T11:40:32.086175+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:32.086175+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5"
+    },
+    {
+      "id": "rec_57973e95302bf56f323a:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 245773",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_57973e95302bf56f323a",
+          "title": "Os macaquinhos do meu sótão",
+          "subtitle": "Teatro para bebés",
+          "start_date": "2027-01-10",
+          "end_date": "2027-01-17",
+          "dates_text": "10 janeiro a 17 janeiro 2027",
+          "times_text": "dom: 11h",
+          "venue": [
+            "Casa do Coreto"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "bebés",
+            "crianças",
+            "famílias",
+            "teatro de marionetas"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Os macaquinhos do meu sótão  é um espectáculo que parte das emoções que se vivem ao longo do dia-a-dia dentro da nossa casa. Nas tarefas mais simples, sentimos alegria, tristeza, raiva...",
+          "source_ref": "245773",
+          "source_url": "https://www.agendalx.pt/events/event/os-macaquinhos-do-meu-sotao/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5",
+            "retrieved_at": "2026-12-26T11:40:32.086175+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:32.086175+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5"
+    },
+    {
+      "id": "rec_a99dcc49fd143346e330:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 249238",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_a99dcc49fd143346e330",
+          "title": "A volta ao mundo em 80 dias",
+          "start_date": "2027-01-10",
+          "end_date": "2027-01-31",
+          "dates_text": "10 janeiro a 31 janeiro 2027",
+          "times_text": "dom: 15h",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "\"Volta ao Mundo em 80 Dias\" é uma empolgante adaptação teatral do clássico romance de Júlio Verne. A história segue o destemido e excêntrico Phileas Fogg, um cavalheiro inglês que faz uma apos...",
+          "source_ref": "249238",
+          "source_url": "https://www.agendalx.pt/events/event/a-volta-ao-mundo-em-80-dias-3/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5",
+            "retrieved_at": "2026-12-26T11:40:32.086175+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:32.086175+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5"
+    },
+    {
+      "id": "rec_8a20dabe908e19be86ea:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 249231",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_8a20dabe908e19be86ea",
+          "title": "Sim... lêncio…",
+          "start_date": "2027-01-10",
+          "end_date": "2027-01-31",
+          "dates_text": "10 janeiro a 31 janeiro 2027",
+          "times_text": "dom: 10h",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "E se o silêncio tivesse cócegas? E se uma bolha de sabão escondesse uma gargalhada?\n\nNum lugar onde tudo parece estar em silêncio, vive uma personagem muito especial com uma missão: descobrir o...",
+          "source_ref": "249231",
+          "source_url": "https://www.agendalx.pt/events/event/sim-lencio/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5",
+            "retrieved_at": "2026-12-26T11:40:32.086175+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:32.086175+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5"
+    },
+    {
+      "id": "rec_c98210d005183985ae63:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 212539",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_c98210d005183985ae63",
+          "title": "Pum Pum Dá! Dá!",
+          "start_date": "2027-01-10",
+          "end_date": "2027-01-24",
+          "dates_text": "10 janeiro a 24 janeiro 2027",
+          "times_text": "dom: 15h",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "bebés",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "As emoções ganham forma, cor e som num universo sensorial encantador. Através dos sons, ritmos e melodias, as paisagens sonoras levam os bebés numa jornada de descoberta e afeto. A alegria vibra,...",
+          "source_ref": "212539",
+          "source_url": "https://www.agendalx.pt/events/event/pum-pum-da-da/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5",
+            "retrieved_at": "2026-12-26T11:40:32.086175+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:32.086175+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5"
+    },
+    {
+      "id": "rec_ec7b98e0acf5f658b028:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 235729",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_ec7b98e0acf5f658b028",
+          "title": "Bicholé",
+          "subtitle": "Teatro rítmico sensorial para bebés",
+          "start_date": "2027-01-10",
+          "end_date": "2027-01-30",
+          "dates_text": "10 janeiro a 30 janeiro 2027",
+          "times_text": "dom: 10h; sáb: 15h",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "música",
+            "teatro"
+          ],
+          "tags": [
+            "bebés",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Inspirado no “Carnaval dos Animais de Camille Saint-Saëns”, todos os bichos foram convidados para uma festa muito especial. Os sons nascem ao ritmo do corpo: há passos gravíssimos de Bicholás,...",
+          "source_ref": "235729",
+          "source_url": "https://www.agendalx.pt/events/event/bichole/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5",
+            "retrieved_at": "2026-12-26T11:40:32.086175+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:32.086175+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5"
+    },
+    {
+      "id": "rec_b458c76a63db5c406f67:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 244425",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_b458c76a63db5c406f67",
+          "title": "Pê i o Aúuuuuuu",
+          "subtitle": "A partir de \"O Pedro e o lobo\"",
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-31",
+          "dates_text": "25 outubro 2026 a 31 janeiro 2027",
+          "times_text": "dom: 9h30",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "música"
+          ],
+          "tags": [
+            "bebés",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Pê i o Aúuuuuuu é uma viagem rítmica, sensorial e musical pela obra O Pedro e o Lobo , de Sergei Prokofiev, pensada para a primeira infância. Através da voz, do corpo, do moviment...",
+          "source_ref": "244425",
+          "source_url": "https://www.agendalx.pt/events/event/pe-i-o-auuuuuuu/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5",
+            "retrieved_at": "2026-12-26T11:40:32.086175+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:32.086175+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5"
+    },
+    {
+      "id": "rec_f0019f4f76438d07c92e:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 249228",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_f0019f4f76438d07c92e",
+          "title": "Pica Pica Picasso",
+          "subtitle": "experiência sensorial para bebés",
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-30",
+          "dates_text": "9 janeiro a 30 janeiro 2027",
+          "times_text": "sáb: 10h",
+          "venue": [
+            "Boutique da Cultura - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "bebés",
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "PICA PICA PICASSO é uma experiência sensorial para bebés que explora as fases artísticas de Pablo Picasso, transformando um atelier de pintura num espaço de descoberta e exploração....",
+          "source_ref": "249228",
+          "source_url": "https://www.agendalx.pt/events/event/pica-pica-picasso-2/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5",
+            "retrieved_at": "2026-12-26T11:40:32.086175+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:32.086175+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5"
+    },
+    {
+      "id": "rec_c5e7bec66cac9fa4e17f:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 249067",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_c5e7bec66cac9fa4e17f",
+          "title": "Em janeiro, na Baobá",
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-30",
+          "dates_text": "9 janeiro a 30 janeiro 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Baobá Livraria"
+          ],
+          "categories": [
+            "literatura"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Em janeiro, na Baobá:\n\nHora do Conto\nc/ Teresa Archer\nHistórias de Coroa na Cabeça! Reis vaidosos, princesas fora do comum e príncipes muito peculiares. Nesta sessão de leitu...",
+          "source_ref": "249067",
+          "source_url": "https://www.agendalx.pt/events/event/em-janeiro-na-baoba-2/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5",
+            "retrieved_at": "2026-12-26T11:40:32.086175+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:32.086175+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=5"
+    },
+    {
+      "id": "rec_8638a8be8a3fafe7073e:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 233945",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_8638a8be8a3fafe7073e",
+          "title": "Jornal Arkivo",
+          "subtitle": "Os 40 anos das Escolas de Calceteiros e Jardinagem",
+          "start_date": "2026-12-31",
+          "end_date": "2026-12-31",
+          "dates_text": "16 novembro a 31 dezembro 2026",
+          "venue": [
+            "Arquivo Municipal de Lisboa"
+          ],
+          "categories": [
+            "ciências"
+          ],
+          "tags": [
+            "crianças",
+            "Escola de Calceteiros",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "O Jornal Arkivo é uma publicação criada pelo Arquivo Municipal de Lisboa para mostrar, de forma leve e divertida, histórias, curiosidades e acontecimentos da cidade guardados no arquivo e de distr...",
+          "source_ref": "233945",
+          "source_url": "https://www.agendalx.pt/events/event/jornal-arkivo/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=4",
+            "retrieved_at": "2026-12-26T11:40:30.105709+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:30.105709+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=4"
+    },
+    {
+      "id": "rec_54bd18b28ebf613f6874:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 248881",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_54bd18b28ebf613f6874",
+          "title": "Sozinho em casa",
+          "start_date": "2026-12-30",
+          "end_date": "2026-12-30",
+          "dates_text": "30 dezembro 2026",
+          "times_text": "10h00",
+          "venue": [
+            "Cinemateca Portuguesa - Museu do Cinema"
+          ],
+          "categories": [
+            "cinema"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "sessão descontraída"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Kevin McAllister, de oito anos, é inadvertidamente esquecido em casa quando a família vai de férias para França na passagem de ano. Ao perceber que ficou sozinho, Kevin aprende a desenrascar-se e...",
+          "source_ref": "248881",
+          "source_url": "https://www.agendalx.pt/events/event/sozinho-em-casa/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=4",
+            "retrieved_at": "2026-12-26T11:40:30.105709+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:30.105709+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=4"
+    },
+    {
+      "id": "rec_f14b5e52b84177975796:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 248720",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_f14b5e52b84177975796",
+          "title": "Raposa manhosa e outras histórias",
+          "start_date": "2026-12-27",
+          "end_date": "2026-12-27",
+          "dates_text": "27 dezembro 2026",
+          "times_text": "11h00",
+          "venue": [
+            "Turim - Um Teatro em Cada Bairro"
+          ],
+          "categories": [
+            "cinema"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "No campo, nada é o que parece: a raposa acha que é uma galinha, o coelho comporta-se como uma cegonha e um pato quer substituir o Pai Natal. Uma antologia de animação europeia deliciosa para toda...",
+          "source_ref": "248720",
+          "source_url": "https://www.agendalx.pt/events/event/raposa-manhosa-e-outras-historias-v-p/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=4",
+            "retrieved_at": "2026-12-26T11:40:30.105709+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:30.105709+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=4"
+    },
+    {
+      "id": "rec_e72fe7235ebdfabb4bea:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 245770",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_e72fe7235ebdfabb4bea",
+          "title": "FAME Jr.",
+          "subtitle": "GTI Animarte",
+          "start_date": "2026-12-26",
+          "end_date": "2027-01-24",
+          "dates_text": "21 novembro 2026 a 24 janeiro 2027",
+          "venue": [
+            "Teatro da Comuna"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Depois do sucesso da série televisiva e do filme, chega agora ao Teatro da Comuna FAME Jr . , um espetáculo musical vibrante e cheio de energia, que...",
+          "source_ref": "245770",
+          "source_url": "https://www.agendalx.pt/events/event/fame-jr/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3",
+            "retrieved_at": "2026-12-26T11:40:28.090187+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:28.090187+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3"
+    },
+    {
+      "id": "rec_62dbfe1d9d2bc6f547dd:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 244093",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_62dbfe1d9d2bc6f547dd",
+          "title": "Mowgli - O Livro da Selva",
+          "subtitle": "Um musical verde",
+          "start_date": "2026-12-26",
+          "end_date": "2027-05-30",
+          "dates_text": "24 outubro 2026 a 30 maio 2027",
+          "times_text": "sáb: 15h; dom: 11h",
+          "venue": [
+            "Teatro Armando Cortez"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "escolas",
+            "famílias",
+            "teatro infantil de lisboa"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "A selva de Rudyard Kipling ganha uma nova vida em palco com Mowgli – O Livro da Selva , a nova produção do TIL – Teatro Infantil de Lisboa. Pensado para o público infantojuvenil, este m...",
+          "source_ref": "244093",
+          "source_url": "https://www.agendalx.pt/events/event/mowgli-o-livro-da-selva/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3",
+            "retrieved_at": "2026-12-26T11:40:28.090187+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:28.090187+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3"
+    },
+    {
+      "id": "rec_de1d9bc70141f49fba92:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 248135",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_de1d9bc70141f49fba92",
+          "title": "Wonderland Lisboa 2026",
+          "start_date": "2026-12-26",
+          "end_date": "2027-01-03",
+          "dates_text": "27 novembro 2026 a 3 janeiro 2027",
+          "venue": [
+            "Parque Eduardo VII"
+          ],
+          "categories": [
+            "feiras"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "gratuito",
+            "jovens",
+            "Natal"
+          ],
+          "audience": "children",
+          "price_category": "free",
+          "description": "O Parque Eduardo VII volta a transformar-se num cenário de Natal com o regresso do Wonderland Lisboa, entre 27 de novembro de 2026 e 3 de janeiro de 2027. Com entrada gratuita, o evento promete diver...",
+          "source_ref": "248135",
+          "source_url": "https://www.agendalx.pt/events/event/wonderland-lisboa-2026/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3",
+            "retrieved_at": "2026-12-26T11:40:28.090187+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:28.090187+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=3"
+    },
+    {
+      "id": "rec_589287fff5253349521f:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 248377",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_589287fff5253349521f",
+          "title": "Os Reis mostram o Palácio da Ajuda",
+          "subtitle": "Especial Natal",
+          "start_date": "2026-12-26",
+          "end_date": "2026-12-29",
+          "dates_text": "5 dezembro a 29 dezembro 2026",
+          "times_text": "vários horários",
+          "venue": [
+            "Palácio Nacional da Ajuda"
+          ],
+          "categories": [
+            "visitas guiadas"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "É Natal no Palácio da Ajuda!\n\nEste ano, viva o espírito natalício de uma forma única. El Rei D. Luís e a Rainha D. Maria Pia abrem as portas do seu palácio para receber as famílias e visitan...",
+          "source_ref": "248377",
+          "source_url": "https://www.agendalx.pt/events/event/os-reis-mostram-o-palacio-da-ajuda-2/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-26T11:40:26.096644+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:26.096644+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_aaefd7cb5866ea9a9b38:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 248324",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_aaefd7cb5866ea9a9b38",
+          "title": "Luís de Matos Impossível ao vivo",
+          "subtitle": "Edição de 2026",
+          "start_date": "2026-12-26",
+          "end_date": "2027-01-10",
+          "dates_text": "17 dezembro 2026 a 10 janeiro 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Teatro Tivoli BBVA"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "“Luis de Matos Impossível Ao Vivo” , que em cada ano se reinventa com novo elenco e novas ilusões, reúne alguns dos mais notáveis mestres da magia contemporânea à escala global.\n\nC...",
+          "source_ref": "248324",
+          "source_url": "https://www.agendalx.pt/events/event/luis-de-matos-impossivel-ao-vivo/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-26T11:40:26.096644+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:26.096644+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_c3562b0b1af800f83c63:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 248293",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_c3562b0b1af800f83c63",
+          "title": "Circo de Natal",
+          "start_date": "2026-12-26",
+          "end_date": "2026-12-27",
+          "dates_text": "5 dezembro a 27 dezembro 2026",
+          "times_text": "vários horários",
+          "venue": [
+            "Coliseu dos Recreios"
+          ],
+          "tags": [
+            "crianças",
+            "famílias",
+            "jovens"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "136 anos depois, a magia do Natal continua a acontecer no mesmo palco.\n\nO Circo de Natal regressa ao Coliseu dos Recreios para cumprir a mais antiga tradição da quadra em Lisboa: reunir famílias...",
+          "source_ref": "248293",
+          "source_url": "https://www.agendalx.pt/events/event/circo-de-natal-5/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-26T11:40:26.096644+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:26.096644+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_4131f5cb6fafe27b13d9:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 247256",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_4131f5cb6fafe27b13d9",
+          "title": "Pocahontas",
+          "subtitle": "Filipe La Féria",
+          "start_date": "2026-12-26",
+          "end_date": "2027-01-31",
+          "dates_text": "21 novembro 2026 a 31 janeiro 2027",
+          "times_text": "vários horários",
+          "venue": [
+            "Teatro Politeama"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "unknown",
+          "description": "Filipe La Féria leva ao palco do Teatro Politeama uma nova pro...",
+          "source_ref": "247256",
+          "source_url": "https://www.agendalx.pt/events/event/pocahontas-2/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2",
+            "retrieved_at": "2026-12-26T11:40:26.096644+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:26.096644+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=2"
+    },
+    {
+      "id": "rec_d6ac4a25016e06bce129:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 244215",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_d6ac4a25016e06bce129",
+          "title": "Cinderela",
+          "subtitle": "O Musical",
+          "start_date": "2026-12-26",
+          "end_date": "2027-03-28",
+          "dates_text": "17 outubro 2026 a 28 março 2027",
+          "times_text": "sáb: 15h; dom: 11h",
+          "venue": [
+            "Academia de Santo Amaro"
+          ],
+          "categories": [
+            "teatro"
+          ],
+          "tags": [
+            "crianças",
+            "famílias"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Depois do enorme sucesso de Rapunzel – O Musical e A Princesa da Neve – O Musical , chega uma nova superprodução para toda a família que dá vida a um dos con...",
+          "source_ref": "244215",
+          "source_url": "https://www.agendalx.pt/events/event/cinderela-6/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-26T11:40:24.096193+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:24.096193+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
+      "id": "rec_95fc15fa43bfb3c2cf59:added:2026-12-26T11:40:38.091433+00:00",
+      "title": "Added: 206049",
+      "date_published": "2026-12-26T11:40:38.091433+00:00",
+      "_gleanyard": {
+        "change": "added",
+        "record": {
+          "id": "rec_95fc15fa43bfb3c2cf59",
+          "title": "A Fábrica da Eletricidade para os mais pequenos",
+          "start_date": "2026-12-26",
+          "end_date": "2027-12-26",
+          "dates_text": "1 agosto 2026 a 26 dezembro 2027",
+          "times_text": "sáb: 10h30; dom: 10h30",
+          "venue": [
+            "MAAT - Museu de Arte, Arquitetura e Tecnologia"
+          ],
+          "categories": [
+            "visitas guiadas"
+          ],
+          "tags": [
+            "crianças"
+          ],
+          "audience": "children",
+          "price_category": "value",
+          "description": "Para que serve a eletricidade? E como é que ela era aqui produzida? Quem tem entre 7 e 12 anos, ponha os capacetes e vão descobrir!\n\nVisita à Central Tejo, no âmbito da qual as crianças são c...",
+          "source_ref": "206049",
+          "source_url": "https://www.agendalx.pt/events/event/a-fabrica-da-eletricidade-para-os-mais-pequenos/",
+          "_source": {
+            "source_id": "agendalx",
+            "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1",
+            "retrieved_at": "2026-12-26T11:40:24.096193+00:00",
+            "mode": "fields",
+            "first_seen": "2026-12-26T11:40:24.096193+00:00",
+            "attribution": "Agenda Cultural de Lisboa, Câmara Municipal de Lisboa (agendalx.pt), CC BY 4.0",
+            "license": "CC-BY-4.0",
+            "license_url": "https://creativecommons.org/licenses/by/4.0/"
+          }
+        }
+      },
+      "url": "https://www.agendalx.pt/wp-json/agendalx/v1/events?per_page=100&page=1"
+    },
+    {
       "id": "rec_550e8b97350d9f9b2147:changed:2026-12-24T12:26:44.120312+00:00",
       "title": "Changed: 245761",
       "date_published": "2026-12-24T12:26:44.120312+00:00",

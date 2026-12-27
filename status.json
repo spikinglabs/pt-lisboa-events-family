@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "generated_at": "2026-12-26T11:40:38.094562Z",
+  "generated_at": "2026-12-27T11:47:17.369062Z",
   "schema_name": "family-event",
-  "healthy": true,
+  "healthy": false,
   "sources": [
     {
       "id": "agendalx",
       "enabled": true,
-      "health": "ok",
-      "checked_at": "2026-12-26T11:40:38.094562Z",
-      "last_success_at": "2026-12-26T11:40:38.094562Z",
+      "health": "degraded",
+      "checked_at": "2026-12-27T11:47:17.369062Z",
+      "last_success_at": "2026-12-27T11:47:17.369062Z",
       "consecutive_failures": 0,
-      "records": 34,
-      "previous_records": 35,
+      "records": 14,
+      "previous_records": 34,
       "rejections": 0,
-      "pages": 8,
+      "pages": 3,
       "model_calls": 0,
       "cost_eur": 0.0,
       "field_fill_rates": {
         "audience": 1.0,
-        "categories": 0.9411764705882353,
+        "categories": 0.8571428571428571,
         "dates_text": 1.0,
         "description": 1.0,
         "end_date": 1.0,
@@ -27,13 +27,19 @@
         "source_ref": 1.0,
         "source_url": 1.0,
         "start_date": 1.0,
-        "subtitle": 0.5,
+        "subtitle": 0.42857142857142855,
         "tags": 1.0,
-        "times_text": 0.8529411764705882,
+        "times_text": 0.7142857142857143,
         "title": 1.0,
         "venue": 1.0
       },
-      "warnings": [],
+      "warnings": [
+        {
+          "kind": "record_drop",
+          "message": "records fell from 34 to 14",
+          "field": null
+        }
+      ],
       "baseline_fill_rates": {
         "audience": 1.0,
         "categories": 0.9411764705882353,
@@ -51,11 +57,11 @@
         "venue": 1.0
       },
       "baseline_rejection_rate": 0.0,
-      "records_digest": "6f63ed625828f0e07bd66ba465e105ce7c1990c8f205248bac23d9bbd27c8ea5",
-      "records_changed_at": "2026-12-26T11:40:38.094562Z",
+      "records_digest": "b045d242d2a182c618fd057ae8f7433682ee357732a5016f6ddc50f3f1b0c07d",
+      "records_changed_at": "2026-12-27T11:47:17.369062Z",
       "error_kind": null,
       "error": null,
-      "note": null,
+      "note": "records fell from 34 to 14",
       "terms": {
         "reviewed_on": "2026-12-15",
         "checked_at": "2026-12-24T12:26:44.770887Z",

@@ -17,45 +17,51 @@
     "url": "https://github.com/spikinglabs/pt-lisboa-events-family"
   },
   "run": {
-    "id": "51942439435-1",
+    "id": "52103758537-1",
     "status": "success",
-    "started_at": "2026-12-26T11:40:22Z",
-    "finished_at": "2026-12-26T11:40:38Z",
-    "duration_seconds": 16.048,
+    "started_at": "2026-12-27T11:47:11Z",
+    "finished_at": "2026-12-27T11:47:17Z",
+    "duration_seconds": 6.046,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/51942439435"
+    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/52103758537"
   },
   "last_success": {
-    "id": "51942439435-1",
+    "id": "52103758537-1",
     "status": "success",
-    "started_at": "2026-12-26T11:40:22Z",
-    "finished_at": "2026-12-26T11:40:38Z",
-    "duration_seconds": 16.048,
+    "started_at": "2026-12-27T11:47:11Z",
+    "finished_at": "2026-12-27T11:47:17Z",
+    "duration_seconds": 6.046,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/51942439435"
+    "url": "https://github.com/spikinglabs/pt-lisboa-events-family/actions/runs/52103758537"
   },
   "datasets": [
     {
       "id": "pt-lisboa-events-family",
-      "rows": 34
+      "rows": 14
     }
   ],
   "checks": [
     {
       "name": "agendalx",
-      "status": "pass",
-      "value": 34
+      "status": "fail",
+      "value": 14,
+      "message": "degraded: records fell from 34 to 14"
+    },
+    {
+      "name": "agendalx/record_drop",
+      "status": "warn",
+      "message": "records fell from 34 to 14"
     }
   ],
   "metrics": {
     "sources": 1,
     "sources_failing": 0,
-    "sources_degraded": 0,
-    "records": 34,
+    "sources_degraded": 1,
+    "records": 14,
     "rejections": 0,
-    "pages": 8,
+    "pages": 3,
     "model_calls": 0,
     "cost_eur": 0.0
   },
@@ -63,5 +69,5 @@
     "name": "gleanyard",
     "version": "0.14.1"
   },
-  "written_at": "2026-12-26T11:40:38Z"
+  "written_at": "2026-12-27T11:47:17Z"
 }

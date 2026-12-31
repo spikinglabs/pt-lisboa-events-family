@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T12:50:00.136585Z",
+  "generated_at": "2026-12-31T13:05:07.671789Z",
   "schema_name": "family-event",
   "healthy": false,
   "sources": [
@@ -8,10 +8,10 @@
       "id": "agendalx",
       "enabled": true,
       "health": "degraded",
-      "checked_at": "2026-12-30T12:50:00.136585Z",
-      "last_success_at": "2026-12-30T12:50:00.136585Z",
+      "checked_at": "2026-12-31T13:05:07.671789Z",
+      "last_success_at": "2026-12-31T13:05:07.671789Z",
       "consecutive_failures": 0,
-      "records": 4,
+      "records": 5,
       "previous_records": 32,
       "rejections": 0,
       "pages": 2,
@@ -27,15 +27,16 @@
         "source_ref": 1.0,
         "source_url": 1.0,
         "start_date": 1.0,
+        "subtitle": 0.2,
         "tags": 1.0,
-        "times_text": 0.5,
+        "times_text": 0.4,
         "title": 1.0,
         "venue": 1.0
       },
       "warnings": [
         {
           "kind": "record_drop",
-          "message": "records fell from 32 to 4",
+          "message": "records fell from 32 to 5",
           "field": null
         }
       ],
@@ -56,14 +57,14 @@
         "venue": 1.0
       },
       "baseline_rejection_rate": 0.0,
-      "records_digest": "81e5c94a8fa024814729ba84433fcecdf7fb219ee08c42543828a70560b28156",
-      "records_changed_at": "2026-12-30T12:50:00.136585Z",
+      "records_digest": "94c9d668dc19a94649f0f6dbf467db92ecec62df7c65906f6d4fafcc02705988",
+      "records_changed_at": "2026-12-31T13:05:07.671789Z",
       "error_kind": null,
       "error": null,
-      "note": "records fell from 32 to 4",
+      "note": "records fell from 32 to 5",
       "terms": {
         "reviewed_on": "2026-12-15",
-        "checked_at": "2026-12-24T12:26:44.770887Z",
+        "checked_at": "2026-12-31T13:05:08.305724Z",
         "pages": {
           "https://www.agendalx.pt/robots.txt": "6672aea44881a6f2240eecae62648a5ed204b5d5686a3794d78f8d6e09345867"
         },
